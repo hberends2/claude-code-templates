@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-28T03:12:47.136046+00:00",
-  "totalJobs": 111,
+  "lastUpdated": "2026-12-29T03:15:00.966571+00:00",
+  "totalJobs": 110,
   "sources": [
     "Anthropic",
     "HackerNews",
@@ -48,26 +48,6 @@
       "postedAt": "Sun, 29 Nov 2026 06:01:44 +0000",
       "tags": [
         "Rust"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "wwr-hr-a-la-carte-senior-word-press-woocommerce-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "company": "HR à la carte",
-      "position": "Senior Word Press / WooCommerce Engineer",
-      "location": "Remote",
-      "remote": true,
-      "salary": "$100,000–$130,000",
-      "description": "Headquarters: Kitchener, Ontario, Canada URL: https://hralacarte.ca Job Title Senior WordPress / WooCommerce Engineer Location Remote – Canada (EST Availability) Employment Type New, Full-Time Permanent position Compensation $100,000–$130,000 CAD annually, plus 5% employer retirement matching and...",
-      "applyUrl": "https://weworkremotely.com/remote-jobs/hr-a-la-carte-senior-word-press-woocommerce-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "source": "WeWorkRemotely",
-      "sourceUrl": "https://weworkremotely.com/remote-jobs/hr-a-la-carte-senior-word-press-woocommerce-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "postedAt": "Sat, 28 Nov 2026 08:40:49 +0000",
-      "tags": [
-        "JavaScript",
-        "Claude Code",
-        "Copilot",
-        "MySQL"
       ],
       "companyIcon": ""
     },
